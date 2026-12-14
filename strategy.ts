@@ -6,7 +6,7 @@
 //   breadth - net inflow >= 5 SOL, small ticket, at most two at a time
 // Both need a real crowd (>= 6 distinct non-creator buyers), a creator who
 // put some skin in at launch but did not dump, and no sell pressure yet.
-// Exits are mechanical: +8% take-profit, -15% stop, 10-slot time stop from
+// Exits are mechanical: +12% take-profit, -15% stop, 10-slot time stop from
 // the fill slot, or the creator selling after we are in. No adds, no
 // trailing, no averaging down - sweeps on the dev window showed every
 // pyramid/dip variant losing money, so this bot banks small edges often
@@ -23,7 +23,7 @@ const CASH_BUFFER = SOL / 50n; // keep 0.02 SOL so exits can always pay fees
 const MAX_AGE = 3; // signal only in creation slot + next three
 const RETRY_AGE = 8; // a failed/rejected fill may retry this long
 const HOLD_SLOTS = 10;
-const TP_BPS = 10_800n; // +8% on cost, net of estimated sell fees
+const TP_BPS = 11_200n; // +12% on cost, net of estimated sell fees (sweep peak)
 const SL_BPS = 8_500n; // -15% on cost
 const SELL_FEE_BPS = 125n; // 95 protocol + 30 creator, fallback rates
 

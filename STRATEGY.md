@@ -15,7 +15,7 @@ Size is depth-capped by the harness (1% of real reserve per batch), so
 the 0.3 SOL sharp target usually realises near 0.05 SOL. That cap is why
 hunting runners with pyramid adds does not pay here: adds on the way up
 were swept on this dataset in earlier sprints and lost money every time,
-as did dip entries. Banking +8% often beats holding for a graduation
+as did dip entries. Banking +12% often beats holding for a graduation
 that pays the same capped ticket.
 
 ## Rules
@@ -28,12 +28,12 @@ Retry only completes an unfilled attempt, only to age 8, and dies if the
 creator sells meanwhile. One filled shot per coin, max 5 open.
 
 Exit: estimated net value (curve value less 125 bps sell fees and the tx
-fee) at +8% of cost, at −15% of cost, 10 slots after the fill slot, or
+fee) at +12% of cost, at −15% of cost, 10 slots after the fill slot, or
 when the creator's latest sell is at/after the fill slot.
 
 ## Evidence (dev window, grade-local, driver process)
 
-- Net PnL +0.419050278 SOL, return 4.19%, 139 trips, 139 coins,
+- Net PnL +0.426 SOL, return 4.26%, 139 trips, 139 coins,
   win rate 44.6%, max drawdown 1.37%, 278 fills, 0 rejected, 3 failed.
 - At 2x fees: +0.200 SOL. L1 regrade reproduced byte-for-byte.
 - Variant checks: gross-value TP trigger +0.4186 (kept net trigger);

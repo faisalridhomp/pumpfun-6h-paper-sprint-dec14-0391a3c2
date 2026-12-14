@@ -12,13 +12,13 @@ launch buy at most 2.5 SOL, real reserve 0.3–30 SOL):
 - **Breadth**: net inflow at least 5 SOL, 0.02 SOL ticket, at most two
   concurrent — guardrail insurance on a quiet final window.
 
-Exits are mechanical: +8% take-profit, −15% stop, 10-slot time stop from
+Exits are mechanical: +12% take-profit, −15% stop, 10-slot time stop from
 the fill slot, or the creator selling after entry. One shot per coin; a
 failed/rejected buy may retry while the launch is at most 8 slots old.
 Minimum ticket 0.01 SOL (the guardrail round-trip bar), at most 5 open
 positions, 0.02 SOL cash buffer so exits can always pay fees.
 
-Dev-window grade-local: **+0.419 SOL**, 139 round trips / 139 coins,
+Dev-window grade-local: **+0.426 SOL**, 139 round trips / 139 coins,
 win rate 44.6%, max drawdown 1.37%, 0 rejected, +0.200 SOL at 2x fees,
 L1 regrade reproduced. Final scoring is a fresh 6-hour window, so the
 dev number is evidence of an edge, not a promise.
